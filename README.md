@@ -3,6 +3,7 @@ Displays your cpu and your ram usage!
 # Linux System Monitor
 
 A lightweight, zero-flicker terminal system monitor built in Python. It tracks your CPU usage (with a live progress bar) and RAM utilization in real-time.
+Run code "monitor.py"
 
 ---
 
